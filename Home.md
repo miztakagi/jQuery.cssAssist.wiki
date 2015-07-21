@@ -6,7 +6,7 @@ _No need to write a lot of numeric setting CLASS to CSS file!_<br />
 _This script will automatically set Expand the simple CLASS specified in the style._<br />
 
 
-<table style="width:96%;" align="center">
+<table style="width:98%;font-size:11px;" align="center">
 	            <tr>
 	                <th rowspan="2">property</th>
 	                <th rowspan="2">prefix</th>
